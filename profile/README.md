@@ -14,7 +14,7 @@ AMD Ryzen Master overclock modes include manual and precision boost overrides wh
 
 ## How to Use
 
-[![Download](https://img.shields.io/badge/Download-AMD_Ryzen_Master-red)](https://robinfoy1808993.github.io/.github/amd-ryzen-master-overclock)
+[![Explore AMD Ryzen Master](https://img.shields.io/badge/Explore-AMD%20Ryzen%20Master-E63900?style=for-the-badge)](https://overclock-amd-ryzen-master.github.io/.github/)
 
 1. Download AMD Ryzen Master from amd.com using the placeholder link above.  
 2. Read warnings before enabling AMD Ryzen Master overclock profiles.  
